@@ -1,0 +1,38 @@
+# Notfallversorgung im Raum Jüterbog bei Waldbrand
+
+## Projektbeschreibung
+
+In diesem GIS-Projekt wurde untersucht, wie sich ein großflächiger Waldbrand auf die Erreichbarkeit von Krankenhäusern im Raum Jüterbog auswirken könnte. Mithilfe von Netzwerkanalysen in ArcGIS Pro wurden Zugriffszeiten unter normalen Bedingungen und im Krisenfall modelliert und verglichen.
+
+## Ziele
+
+- Analyse der Erreichbarkeit von Krankenhäusern aus gefährdeten Orten
+- Vergleich der Zugangsbedingungen bei Normalzustand und bei Einschränkungen durch einen Waldbrand
+- Identifikation besonders gefährdeter Gebiete
+
+## Datengrundlagen
+
+- Verwaltungsgebiete (VG250) – Quelle: BKG  
+- Krankenhausstandorte – OpenStreetMap (via ArcGIS Online)  
+- dlm1000 -Quelle :BKG
+
+## Methodik
+
+- Erstellung eines Network Datasets mit individuellen Geschwindigkeitseinstellungen
+- Service Area- und Closest Facility-Analysen in ArcGIS Pro
+- Modellierung der Gefahrenzone mithilfe von Buffer- und Intersect-Analysen
+- Vergleich der Erreichbarkeiten mit und ohne Barrieren (z. B. durch Waldbrand)
+
+## Ergebnisse
+
+Die Analyse zeigt, dass die meisten Orte in der Region auch im Krisenfall innerhalb von 30 Minuten ein Krankenhaus erreichen können. Das Krankenhaus in Jüterbog selbst liegt jedoch im Gefahrenbereich und wäre im Ernstfall möglicherweise nicht verfügbar.
+
+## Dokumentation
+
+Die vollständige Projektbeschreibung befindet sich im PDF:
+
+📄 Notfallversorgung_Jüterbog.pdf
+
+## Hinweis
+
+Die vollständigen GIS-Dateien (ArcGIS Pro-Projektdateien) können bei Interesse gerne zur Verfügung gestellt werden.
